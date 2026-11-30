@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const footerHTML = `
         <div class="footer-container">
             <div class="footer">
-                <a>Tentez la science ouverte !</a>
+                <a href="slowlife.html">Ralentissez !</a>
                 <a href="index.html"><b>MGG</b></a>
                 <a>Dernière mise à jour: Avril 2026</a>
             </div>
