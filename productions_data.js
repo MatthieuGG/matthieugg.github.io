@@ -5,6 +5,47 @@ const productionsEntries = [
     title: "2026",
     entries: [
       {
+        date: "2026-12", 
+        subtitle:"SOFPEL",
+        href: "https://academic.oup.com/ndd/article/26/Supplement_1/aduag006.030/9137795",
+        img: "img/carousel/2026-sofpel.jpg",
+        alt: "Gallou-Guyot 2026 SOFPEL",
+        text: 
+        `
+        <p>
+        Première valorisation issue de ma collaboration avec le Pr Allali au sein du 
+        <a href="https://www.chuv.ch/fr/memoire/clm-home/"> Centre Leenards de la mémoire</a> 
+       - un immense merci à Gilles et toutes les équipes du CHUV et du HUG !
+        </p>
+        <p>
+        Dans cet acte du 32ème congrès de la
+        <a href="">SOFPEL</a>, 
+        nous présentons les liens entre la présence de plaques amyloïdes dans le cortex cérébrale et le comportement 
+        en activité physique de personnes âgées consultant en clinique de la mémoire.
+        <br>
+        Sachant l'activité physique protectrice pour la santé cognitive, est-ce que l'accumulation protéique est 
+        décelable suivant l'activité physique ?
+        <br>
+        Dans ces résultats préliminaires issus d'une cohorte multicentrique, nous montrons que 
+        1) il ne semble pas y avoir de différence en termes 
+        d'activité physique spontanée entre les patient.e.s au statut amyloïde positif ou négatif, mais surtout 
+        2) il s'agit de patient extrêmement actifs, avec une activité physique souvent 2x supérieure aux 
+        recommandations de l'OMS (150-300 minutes/semaine) !
+        <br>
+        Ces résultats nécessiteront d'être confirmés par d'autres approches et plus de données.
+        </p>
+        <p>
+        Papier accessible librement ici: <a href="https://academic.oup.com/ndd/article/26/Supplement_1/aduag006.030/9137795"  target="_blank" rel="noopener noreferrer">https://doi.org/10.1159/ndd/aduag006.030</a>  
+        </p>
+        `,
+        citation: 
+        `
+        Gallou-Guyot, M., Griffa, A., Miftari, A., Quattrocchi, L., Golzne, V., Ribaldi, F., Garibotto, V., Frisoni, G., 
+        Bommarito, G., & Allali, G. (2026). Activités physiques chez des patients non-déments en clinique de la mémoire: Le rôle de l’amyloïde. 
+        Neurodegenerative Diseases, 26. 32ème congrès de la SOFPEL https://doi.org/10.1159/ndd/aduag006.030
+        `    
+      },        
+      {
         date: "2026-07", 
         subtitle:"Haematologica",
         href: "https://haematologica.org/article/view/13146",
